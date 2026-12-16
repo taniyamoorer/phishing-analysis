@@ -4,7 +4,7 @@ A review of real phishing emails collected from my own inbox spam folder. For ea
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-## Sample 1 — Fake credit bureau alert
+## Sample 1 - Fake credit bureau alert
 
 **From:** "3Bureau.CreditScores" <servicesmemberteam@yandex.ru>
 **Subject:** Hello Taniyamoorer Your 2026 Transunion, Equifax and Experian Credit-Scores, 12/01/2026
