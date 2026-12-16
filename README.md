@@ -18,7 +18,7 @@ A review of real phishing emails collected from my own inbox spam folder. For ea
 - Greeting uses a name that is not the recipient's (Taniyamoorer)
 - Addressed to a random numbered Gmail account (support_6311175@googlemail.com)
 - Subject pushes a date (12/01/2026)
-- TransUnion spelled wrong ("Transunion")
+- TransUnion has a capitalization difference ("Transunion")
 - Took about 19 hours to deliver ("Delivered after 69571 seconds")
   
 **Verdict:** Phishing - unclear intent
@@ -35,7 +35,7 @@ genuine. Authentication proves the sending domain, not the sender's intent.
 **From:** "Cloud.Notice." <nooreply@xgtxwyxdnmy.us>
 **Subject:** ⛔️ ACCOUNT SUSPENDED — YOUR ACCOUNT AND ALL DATA WILL BE DELETED.
 **SPF:** pass (89.252.128.146)
-**DKIM:** N/A
+**DKIM:** none
 **DMARC:** fail
 
 **Findings:**
@@ -48,10 +48,10 @@ genuine. Authentication proves the sending domain, not the sender's intent.
 - Subject uses all caps, a warning emoji, and a threat of total data loss
 - Display name "Cloud.Notice." is generic
 
-**Verdict:** Phishing - credential harvesting 
+**Verdict:** Phishing - fake account suspension scare
 
 **Notes:** SPF passed but DMARC failed, so the sending server wasn't authorized for the domain in the From
-line. The 1969 date and missing DKIM back that up.
+line. 
 
 <img width="1075" height="409" alt="Screenshot 2026-12-16 174444" src="https://github.com/user-attachments/assets/46b7f16f-720a-4149-938d-bd9d116dd3ef" />
 
