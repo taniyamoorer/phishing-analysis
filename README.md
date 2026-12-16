@@ -13,12 +13,14 @@ A review of real phishing emails collected from my own inbox spam folder. For ea
 **DMARC:** pass
 
 **Findings:**
-- Sending domain is a free Russian webmail provider
+- Sending domain is a free Russian webmail provider (yandex.ru)
 - Display name impersonates a credit score service
-- Recipient is an unrelated numbered Gmail account
-- Greeting uses a name that is not the recipient's
-- "Transunion" misspelled
-
+- Greeting uses a name that is not the recipient's (Taniyamoorer)
+- Addressed to a random numbered Gmail account (support_6311175@googlemail.com)
+- Subject pushes a date (12/01/2026)
+- TransUnion spelled wrong ("Transunion")
+- Took about 19 hours to deliver ("Delivered after 69571 seconds")
+  
 **Verdict:** Phishing - unclear intent
 
 **Notes:** All three authentication checks passed because the domain is
